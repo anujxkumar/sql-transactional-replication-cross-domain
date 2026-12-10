@@ -3,6 +3,13 @@
 > **Use this when:** a database on a SQL Server in one datacenter or domain must be continuously copied to a SQL Server VM in Azure (or another domain) that has no trust with the source, for reporting or as the first step of a migration.
 > **Platforms:** SQL Server 2016–2022 (Publisher/Distributor and Subscriber), SQL Server Agent, site-to-site VPN or private connectivity, Azure VM · **Effort:** 1–2 days + initial snapshot time · **Risk:** Medium (agent security, schema changes)
 
+> [!NOTE]
+> **In plain words:** This keeps a live copy of a database on another server, in Azure or in another network, updated within seconds or minutes. It's useful for running reports without slowing the main system, or as the first step of a migration, and it works even when the two networks don't trust each other.
+>
+> **Who it helps:** Database and server admins preparing a migration or a reporting copy.  
+> **What you end up with:** A continuously updated copy you can read from or migrate to.  
+> **Real-world size:** 1–2 days, plus the time for the first full copy.
+
 **At a glance**
 
 ```mermaid
