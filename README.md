@@ -3,6 +3,16 @@
 > **Use this when:** a database on a SQL Server in one datacenter or domain must be continuously copied to a SQL Server VM in Azure (or another domain) that has no trust with the source, for reporting or as the first step of a migration.
 > **Platforms:** SQL Server 2016–2022 (Publisher/Distributor and Subscriber), SQL Server Agent, site-to-site VPN or private connectivity, Azure VM · **Effort:** 1–2 days + initial snapshot time · **Risk:** Medium (agent security, schema changes)
 
+**At a glance**
+
+```mermaid
+flowchart LR
+  P["Publisher<br/>domain A"] --> DIST["Distributor"]
+  DIST --> S["Subscriber<br/>domain B"]
+  SNAP["Snapshot share"] -.-> S
+  A["SQL logins or<br/>matched local accounts"] -.-> DIST
+```
+
 ## Contents
 - [Repository contents](#repository-contents)
 - [1. Overview & scope](#1-overview--scope)
