@@ -165,6 +165,15 @@ Replication doesn't change Publisher data. To remove it: drop the subscription (
 - [ ] SQL login password stored in the vault; rotation owner named
 - [ ] Excluded tables and their alternative copy job documented
 
+## Symptoms and error messages this guide helps with
+
+If you searched for one of these, you're in the right place:
+
+- **"SQL Server replication requires the actual server name to make a connection to the server"**: Connect with the real server name, not an alias or IP.
+- **Replication agent: "The process could not connect to Distributor"**: Name resolution, logins or agent accounts across domains.
+- **SQL Server transactional replication between untrusted domains**: SQL authentication and hosts-file approach.
+- **Snapshot folder access denied for the Distribution Agent**: Share and NTFS permissions.
+
 ## References
 **Microsoft Learn**
 - [Transactional replication](https://learn.microsoft.com/sql/relational-databases/replication/transactional/transactional-replication)
